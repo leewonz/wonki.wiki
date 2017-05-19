@@ -1,5 +1,6 @@
 // config/database.js
-```module.exports = {
+```
+module.exports = {
     'connection': {
         'host': 'localhost',
         'user': 'username(root)',
@@ -7,4 +8,5 @@
     },
 	'database': 'wonki',
     'users_table': 'users'
-};```
+};
+```
